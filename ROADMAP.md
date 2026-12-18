@@ -27,7 +27,7 @@ A structured, 52-week curriculum designed for the **Gold Duke of Edinburgh (DofE
 ## Quarter 1: C Fundamentals & Under-the-Hood Memory (Weeks 1–13)
 *Setup: Windows, VS Code, GCC*
 
-- [ ] **Week 1 – Compilation Pipeline & Types:** Explore preprocessing, compiling, assembling, and linking with `gcc -Wall -Wextra -save-temps`; compare C primitive sizes (`sizeof`) to Java.
+- [x] **Week 1 – Compilation Pipeline & Types:** Explore preprocessing, compiling, assembling, and linking with `gcc -Wall -Wextra -save-temps`; compare C primitive sizes (`sizeof`) to Java.
   - *eDofE Log:* Explored the 4-stage GCC compilation pipeline and analyzed primitive data type memory footprints.
 - [ ] **Week 2 – Pointers & Memory Addresses:** Learn `&` and `*` operators, inspect stack memory addresses, and implement a `swap()` function using pass-by-reference.
   - *eDofE Log:* Implemented pointer-based pass-by-reference functions and inspected stack memory addresses.
