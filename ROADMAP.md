@@ -56,101 +56,99 @@ A structured, 52-week curriculum designed for the **Gold Duke of Edinburgh (DofE
 
 ---
 
-## Quarter 2: Data Structures, Linux & Raspberry Pi 5 Transition (Weeks 14–26)
-*Setup: Transitioning from Windows to Raspberry Pi 5 (Raspberry Pi OS)*
+## Quarter 2: 3D Raylib & Core Data Structures (Weeks 14–26)
+*Setup: Windows, VS Code, GCC, Raylib*
 
-- [ ] **Week 14 – Linked Lists & Manual Cleanup:** Build a singly linked list from scratch and write an iterative/recursive destructor to free every node cleanly.
-  - *eDofE Log:* Implemented a dynamic singly linked list with leak-free node insertion and deletion.
-- [ ] **Week 15 – Hash Tables & Arena Allocators:** Build a basic hash map or a simple linear memory arena to learn how fast C programs batch memory allocations.
-  - *eDofE Log:* Built a basic hash table in C to practice collision handling and dynamic pointer management.
-- [ ] **Week 16 – Command-Line Arguments & Parsing:** Use `argc`, `argv`, and `getopt` to build a Linux-style CLI utility.
-  - *eDofE Log:* Created a command-line utility supporting standard POSIX flags and argument parsing.
-- [ ] **Week 17 – Raspberry Pi 5 Setup & SSH Workflow:** Set up Raspberry Pi OS on your Pi 5, install `build-essential` and `gdb`, and configure VS Code Remote-SSH from your Windows PC.
-  - *eDofE Log:* Configured Raspberry Pi 5 development environment and established a Remote-SSH C workflow.
-- [ ] **Week 18 – Linux File Descriptors & System Calls:** Bypass standard `<stdio.h>` to use raw POSIX system calls (`open`, `read`, `write`, `close`).
-  - *eDofE Log:* Wrote low-level Linux file operations using direct POSIX system calls and file descriptors.
-- [ ] **Week 19 – Reading Pi 5 Hardware Telemetry:** Read CPU temperature and system stats directly from Linux virtual files (`/sys/class/thermal/...`).
-  - *eDofE Log:* Developed a C system monitor to parse real-time CPU temperature data from the Linux kernel.
-- [ ] **Week 20 – Processes & `fork()`/`exec()`:** Learn how Linux spawns processes using `fork()`, `wait()`, and `execvp()` to build a bare-bones command shell.
-  - *eDofE Log:* Built a minimal Unix shell capable of spawning and managing child processes.
-- [ ] **Week 21 – POSIX Threads (`pthreads`) & Mutexes:** Run concurrent loops across the Pi 5's quad-core CPU and prevent race conditions using `pthread_mutex_t`.
-  - *eDofE Log:* Implemented multi-threaded execution on Raspberry Pi 5 using pthreads and mutex locks.
-- [ ] **Week 22 – Pi 5 GPIO Architecture (`libgpiod`):** Install `libgpiod-dev` (required for the Pi 5's RP1 southbridge chip) and blink an LED using C.
-  - *eDofE Log:* Interfaced with Raspberry Pi 5 GPIO hardware via the modern libgpiod C library.
-- [ ] **Week 23 – Hardware Inputs & Polling/Events:** Wire a push-button to the Pi 5 GPIO and detect physical button presses using `libgpiod` edge events.
-  - *eDofE Log:* Programmed hardware interrupt/edge-event detection for physical button inputs on Raspberry Pi 5.
-- [ ] **Week 24 – PWM / Timing Precision:** Use `clock_nanosleep` for microsecond-accurate timing loops to control LED brightness or a buzzer.
-  - *eDofE Log:* Engineered high-precision microsecond timing loops in C for hardware signal control.
-- [ ] **Week 25 – Linux Sockets (TCP Networking):** Create a lightweight TCP server in C on the Pi 5 that sends live sensor/CPU data to your Windows PC.
-  - *eDofE Log:* Built a raw Berkeley sockets TCP server in C to stream telemetry over a local network.
-- [ ] **Week 26 – Q2 Mini-Project (Pi 5 Hardware Dashboard CLI):** Combine threads, `libgpiod`, and terminal ANSI escape codes to build a live hardware status monitor on the Pi 5.
-  - *eDofE Log:* Completed a multi-threaded C terminal dashboard monitoring Pi 5 system metrics and GPIO states.
-
----
-
-## Quarter 3: 3D Graphics & Physics Foundations with Raylib (Weeks 27–39)
-*Setup: Windows or Pi 5 (Raylib runs natively on both)*
-
-- [ ] **Week 27 – Raylib Setup & The Game Loop:** Install Raylib, link it in your `Makefile`, and create a 60 FPS window with `InitWindow` and `BeginDrawing`.
-  - *eDofE Log:* Configured Raylib C library bindings and established a fixed-framerate rendering loop.
-- [ ] **Week 28 – Delta Time (`GetFrameTime()`) & 2D Kinematics:** Move shapes smoothly independent of framerate using `position += velocity * dt`.
-  - *eDofE Log:* Implemented framerate-independent 2D kinematic motion using delta-time integration.
-- [ ] **Week 29 – Raylib 3D Camera & Coordinate Space:** Initialize a `Camera3D`, render a 3D grid (`DrawGrid`), and understand X/Y/Z axes and perspective projection.
-  - *eDofE Log:* Set up a 3D perspective camera and spatial coordinate grid in Raylib.
-- [ ] **Week 30 – 3D Primitives & Transformations:** Render cylinders, cones, and cubes (`DrawCylinder`, `DrawCube`) to assemble a basic static rocket mesh.
-  - *eDofE Log:* Constructed a composite 3D rocket model using geometric primitives and coordinate transforms.
-- [ ] **Week 31 – `raymath.h` & 3D Vector Math:** Use `Vector3Add`, `Vector3Scale`, and `Vector3Normalize` to handle 3D forces and directions cleanly.
-  - *eDofE Log:* Applied 3D vector algebra via raymath.h to calculate directional thrust and velocity vectors.
-- [ ] **Week 32 – Orbiting & Tracking 3D Cameras:** Program a dynamic camera that smoothly follows a moving 3D object and allows mouse-orbit inspection.
-  - *eDofE Log:* Programmed a dynamic tracking 3D camera system with user-controlled orbital viewing.
-- [ ] **Week 33 – Numerical Integration (Euler vs. Velocity Verlet):** Implement physics state updates (`accel -> vel -> pos`) and compare integration accuracy.
-  - *eDofE Log:* Implemented numerical integration solvers to simulate continuous physical acceleration and trajectory.
-- [ ] **Week 34 – Tsiolkovsky Rocket Equation & Variable Mass:** Model fuel burn rate where rocket mass decreases every frame, increasing acceleration under constant thrust.
-  - *eDofE Log:* Programmed variable-mass physics to simulate fuel consumption and changing thrust-to-weight ratios.
-- [ ] **Week 35 – Atmospheric Drag & Altitude Density:** Model exponential air density drop-off with altitude and apply aerodynamic drag ($F_d = \frac{1}{2}\rho v^2 C_d A$).
-  - *eDofE Log:* Added altitude-dependent atmospheric density and aerodynamic drag calculations to the physics engine.
-- [ ] **Week 36 – 3D Pitch/Yaw Rotation & Gravity Turn:** Use rotation matrices/quaternions (`MatrixRotateZ`) to tilt the rocket gradually into a realistic gravity turn trajectory.
-  - *eDofE Log:* Implemented 3D orientation matrices to simulate a pitch-over gravity turn maneuver.
-- [ ] **Week 37 – Particle Systems with Object Pools:** Pre-allocate a fixed array of `Particle` structs (zero runtime `malloc`) to render rocket exhaust smoke and flame.
-  - *eDofE Log:* Built a memory-pooled 3D particle system for real-time rocket exhaust visualization.
-- [ ] **Week 38 – Lighting & Custom 3D Environment:** Add basic Raylib lighting shaders or skybox gradients, a launchpad structure, and terrain ground plane.
-  - *eDofE Log:* Enhanced 3D scene depth with a launchpad environment, ground plane, and directional shading.
-- [ ] **Week 39 – Q3 Mini-Project (1D Vertical Launch Prototype):** Combine variable mass, drag, gravity, and particle exhaust into a working vertical launch test.
-  - *eDofE Log:* Completed a functional 1D rocket ascent prototype integrating thrust, drag, and exhaust particles.
+- [ ] **Week 14 – Raylib Setup & Basic Loop:** Link `libraylib.a` in your Makefile. Build a clean window (`InitWindow`, `SetTargetFPS`) and render basic 2D primitives with keyboard input.
+  - *eDofE Log:* Configured Raylib static library linking in Makefile and built an interactive 60 FPS graphics window loop.
+- [ ] **Week 15 – 3D Coordinate Space & Cameras:** Configure `Camera3D` (`CAMERA_FREE` and `CAMERA_ORBITAL`), `BeginMode3D`, and `DrawGrid`. Render 3D spheres, cubes, and cylinders with basic lighting/wires.
+  - *eDofE Log:* Implemented 3D world-space rendering with orbital and free-roam camera controls in Raylib.
+- [ ] **Week 16 – `raymath.h` & 3D Transformations:** Practice 3D vector addition, scaling, cross products, and rotation matrices (`MatrixRotateXYZ`) to orient and position meshes in 3D space.
+  - *eDofE Log:* Applied 3D vector algebra and rotation matrices to transform and orient 3D objects in space.
+- [ ] **Week 17 – Object-Pooled Particle System:** Allocate a fixed-size C array of particle structs (`malloc`) to render 3D particle bursts without runtime memory allocations.
+  - *eDofE Log:* Built a zero-allocation object pool in C to manage and render 3D particle systems efficiently.
+- [ ] **Week 18 – Ring Buffers for 3D Trails:** Implement a circular buffer (ring buffer) from scratch to store the last 500 `Vector3` positions and draw a smooth 3D trail.
+  - *eDofE Log:* Engineered a fixed-capacity circular buffer in C to store coordinate history and render 3D trails.
+- [ ] **Week 19 – 2D/3D HUD & Telemetry Overlay:** Use `DrawText` and `TextFormat` outside `BeginMode3D` to display live array stats, comparisons, FPS, and heap memory usage.
+  - *eDofE Log:* Created a 2D screen-space HUD overlay displaying live telemetry metrics and memory statistics.
+- [ ] **Week 20 – Singly & Doubly Linked Lists:** Build a pointer-based linked list in C with insertion, deletion, and clean teardown (`free`), verified with zero memory leaks.
+  - *eDofE Log:* Implemented pointer-based singly and doubly linked lists with leak-free dynamic node cleanup.
+- [ ] **Week 21 – Stacks & Queues:** Implement array-backed and pointer-backed stacks/queues to manage simulation states and step-by-step algorithm operations.
+  - *eDofE Log:* Built LIFO stack and FIFO queue data structures to manage sequential simulation states.
+- [ ] **Week 22 – Hash Tables:** Write a basic hash table with separate chaining to map string configuration keys (e.g., `"array_size"`, `"speed"`, `"algorithm"`) from a `.cfg` file.
+  - *eDofE Log:* Developed a hash table with separate chaining to parse and store external configuration settings.
+- [ ] **Week 23 – Binary Trees & Heaps:** Implement a Binary Search Tree (BST) and an array-backed Binary Max-Heap in C.
+  - *eDofE Log:* Constructed a Binary Search Tree and an array-backed Binary Heap to organize hierarchical data.
+- [ ] **Week 24 – Sorting Algorithms in C:** Implement Bubble Sort, QuickSort, MergeSort, and HeapSort as step-by-step state functions so each swap/comparison can be paused and inspected.
+  - *eDofE Log:* Implemented four core sorting algorithms as incremental state machines for step-by-step inspection.
+- [ ] **Week 25 – 3D Pillar Mapping & Color Highlighting:** Map array indices and values to 3D columns (`DrawCube`), highlighting active comparisons, pivots, and sorted elements in distinct colors.
+  - *eDofE Log:* Mapped array state data to 3D geometric columns with dynamic color-coding for active algorithm operations.
+- [ ] **Week 26 – Q2 Mini-Project (3D Sorting Algorithm Visualizer):** Combine your step-by-step sorting engines, orbital `Camera3D`, and live HUD into a standalone Windows 3D visualizer.
+  - *eDofE Log:* Completed an interactive 3D sorting algorithm visualizer featuring real-time camera controls and performance counters.
 
 ---
 
-## Quarter 4: Building & Polishing the 3D Rocket Launch Simulator (Weeks 40–52)
-*Capstone DofE Project: 3D Rocket Launch Simulation in C*
+## Quarter 3: Embedded Linux & Raspberry Pi 5 Hardware (Weeks 27–39)
+*Setup: Raspberry Pi 5 (Raspberry Pi OS), SSH, GCC, GDB*
 
-- [ ] **Week 40 – Simulation Architecture & State Machine:** Structure the project cleanly into `physics.c`, `render.c`, `ui.c`, and `main.c` with states (`PRELAUNCH`, `ASCENT`, `MECO`, `STAGE_SEP`).
-  - *eDofE Log:* Architected a modular C codebase and finite state machine for multi-phase rocket flight.
-- [ ] **Week 41 – Multi-Stage Separation Mechanics:** Implement a two-stage rocket where Stage 1 detaches at fuel depletion, becoming an independent falling physics body.
-  - *eDofE Log:* Implemented multi-stage separation physics with independent rigid-body tracking for spent boosters.
-- [ ] **Week 42 – Gimbal Thrust Vector Control (TVC):** Add PID or proportional pitch control so the rocket actively steers toward a target pitch angle.
-  - *eDofE Log:* Programmed simulated thrust vector control (TVC) to stabilize and steer the rocket's ascent angle.
-- [ ] **Week 43 – Interactive Launch Controls:** Add keyboard controls for throttle (`0–100%`), ignition (`SPACE`), stage separation, and camera presets (`1–4`).
-  - *eDofE Log:* Added real-time user flight controls for throttle modulation, staging, and camera switching.
-- [ ] **Week 44 – Live Telemetry HUD Overlay:** Render 2D HUD text and gauges (`DrawText`, `DrawRectangle`) showing altitude, velocity, G-force, fuel %, and dynamic pressure (Max-Q).
-  - *eDofE Log:* Designed a real-time 2D telemetry HUD displaying altitude, velocity, G-load, and fuel levels.
-- [ ] **Week 45 – Trajectory Trail & Apogee Prediction:** Store historical positions in a ring buffer to draw a 3D flight path line and calculate predicted apogee.
-  - *eDofE Log:* Implemented a circular buffer to render a persistent 3D trajectory trail and apogee marker.
-- [ ] **Week 46 – CSV Flight Data Logger:** Stream frame-by-frame telemetry (`time, altitude, velocity, mass`) to a `.csv` file during flight for post-launch analysis.
-  - *eDofE Log:* Built a file-logging module to export complete flight telemetry datasets to CSV format.
-- [ ] **Week 47 – Sound Effects & Audio Mixing:** Add Raylib audio (`InitAudioDevice`) with pitch-modulated rocket engine rumble and staging separation sounds.
-  - *eDofE Log:* Integrated real-time audio synthesis and sound effects linked to engine throttle state.
-- [ ] **Week 48 – *(Optional)* Pi 5 Physical Launch Controller:** Connect a physical button/switch on your Raspberry Pi 5 GPIO to trigger ignition and staging in your simulation.
-  - *eDofE Log:* Integrated Raspberry Pi 5 GPIO hardware switches as a physical mission-control console.
-- [ ] **Week 49 – Memory Audit & Performance Profiling:** Run Valgrind/AddressSanitizer to verify zero memory leaks and optimize frame times to a locked 60 FPS.
-  - *eDofE Log:* Performed full memory safety auditing and frame-time profiling to ensure zero leaks.
-- [ ] **Week 50 – Edge-Case Testing & Physics Tuning:** Test extreme flight profiles (abort scenarios, steep launches, zero-fuel crashes) and tune ISP/drag constants.
-  - *eDofE Log:* Conducted edge-case physics testing and calibrated propulsion constants for realistic flight behavior.
-- [ ] **Week 51 – Code Documentation & GitHub Repository:** Clean up comments, write a clear `README.md` with build instructions, and push the finished project to GitHub.
-  - *eDofE Log:* Documented C source code, authored build instructions, and published the repository.
-- [ ] **Week 52 – Final Demo Video & Assessor Summary:** Record a 2-minute flight demonstration video and compile your weekly logs for your Gold DofE Assessor's report.
-  - *eDofE Log:* Recorded final simulation showcase and compiled complete 52-week evidence portfolio for DofE assessment.
+- [ ] **Week 27 – Headless Embedded Workflow:** Configure SSH, `tmux`, `gdb`, and `valgrind` on your Raspberry Pi 5. Set up clean terminal-based Makefiles for ARM Linux builds.
+  - *eDofE Log:* Established a headless SSH development environment and ARM Linux build pipeline on the Raspberry Pi 5.
+- [ ] **Week 28 – Fixed-Width Types & Hardware Registers:** Use `<stdint.h>` (`uint8_t`, `uint16_t`, `uint32_t`) and bitwise masking to pack and unpack multi-byte hardware register values.
+  - *eDofE Log:* Applied fixed-width integer types and bit-field manipulation to decode hardware register layouts.
+- [ ] **Week 29 – GPIO Digital Output (`libgpiod`):** Interface with the Pi 5 RP1 chip using modern `libgpiod` in C to drive status LEDs and a piezo buzzer.
+  - *eDofE Log:* Programmed digital GPIO output control in C using libgpiod to drive external LEDs and a piezo buzzer.
+- [ ] **Week 30 – GPIO Inputs & Hardware Edge Interrupts:** Use `gpiod_line_request_wait_edge_events` to detect physical pushbutton presses via kernel edge events rather than CPU polling.
+  - *eDofE Log:* Implemented interrupt-driven GPIO input handling using kernel edge events to detect button presses efficiently.
+- [ ] **Week 31 – Software PWM & Timing Control:** Generate precise pulse-width modulation (PWM) timing loops using `clock_nanosleep` (`CLOCK_MONOTONIC`) to control LED brightness or buzzer tones.
+  - *eDofE Log:* Built monotonic-clock PWM timing loops in C to modulate LED intensity and audio frequencies.
+- [ ] **Week 32 – I2C Bus Communication (`linux/i2c-dev.h`):** Open `/dev/i2c-1` using POSIX `open()` and `ioctl()` to read raw register bytes from an I2C sensor (e.g., BMP280 or MPU6050).
+  - *eDofE Log:* Implemented low-level Linux I2C bus communication using POSIX ioctl calls to read raw sensor data.
+- [ ] **Week 33 – Sensor Calibration & Filtering Math:** Convert raw two's-complement sensor bytes into real physical units and apply a low-pass filter to smooth hardware noise.
+  - *eDofE Log:* Wrote two's-complement conversion routines and a digital low-pass filter to calibrate noisy sensor readings.
+- [ ] **Week 34 – POSIX File I/O & Binary Logging (`fsync`):** Use low-level `open()`, `write()`, and `fsync()` system calls to log high-frequency hardware events without corrupting records.
+  - *eDofE Log:* Built a crash-safe binary event logger using low-level POSIX file descriptors and fsync flushing.
+- [ ] **Week 35 – Multithreading (`pthreads`) & Mutexes:** Split hardware polling, control logic, and network tasks into concurrent POSIX threads synchronized with `pthread_mutex_t`.
+  - *eDofE Log:* Architected a multi-threaded C application using pthreads and mutex locks for thread-safe data sharing.
+- [ ] **Week 36 – POSIX Signals & Safe Hardware Shutdown:** Handle `SIGINT` and `SIGTERM` using `sigaction` so your Pi 5 safely de-energizes GPIO pins and closes file descriptors on exit.
+  - *eDofE Log:* Implemented POSIX signal handlers with sigaction to guarantee safe GPIO cleanup on program termination.
+- [ ] **Week 37 – UDP/TCP Sockets on Linux:** Write a lightweight POSIX socket sender (`socket`, `sendto` / `connect`) on the Pi 5 to transmit compact control packets over your local network.
+  - *eDofE Log:* Built a POSIX network socket client on Raspberry Pi OS to transmit hardware events over LAN.
+- [ ] **Week 38 – Cross-Platform Binary Protocol:** Define a shared `<stdint.h>` packet header (`htonl`/`ntohl`) so ARM (Pi 5) and x86 (Windows) exchange commands reliably without struct-padding bugs.
+  - *eDofE Log:* Designed an endian-safe binary network protocol using fixed-width integers for cross-architecture communication.
+- [ ] **Week 39 – Q3 Mini-Project (Hardware Input & Telemetry Daemon):** Build a headless Pi 5 daemon that reads physical buttons via `libgpiod` interrupts, updates LED indicators, and broadcasts events over LAN.
+  - *eDofE Log:* Completed a headless embedded Linux daemon that captures hardware button interrupts and broadcasts network telemetry.
 
 ---
+
+## Quarter 4: Capstone — 3D Rocket Launch Simulator (Weeks 40–52)
+*Setup: Windows (Physics & Raylib) + Raspberry Pi 5 (Mission Control Console)*
+
+- [ ] **Week 40 – Fixed-Timestep Simulation Core:** Write a standalone C physics library (`rocket_physics.c/.h`) using a deterministic fixed-timestep accumulator loop with zero graphics dependencies.
+  - *eDofE Log:* Architected a decoupled, fixed-timestep C physics engine for deterministic trajectory calculations.
+- [ ] **Week 41 – Thrust, Fuel Burn & Atmospheric Drag:** Model vertical and angled flight using engine thrust, decreasing propellant mass, air density drop-off, and quadratic drag ($F_d = \frac{1}{2}\rho v^2 C_d A$).
+  - *eDofE Log:* Implemented variable-mass rocket propulsion and altitude-dependent aerodynamic drag equations in C.
+- [ ] **Week 42 – Two-Stage Separation & Parachute States:** Implement a finite-state machine (`IDLE -> ARMED -> COUNTDOWN -> STAGE1 -> MECO -> STAGE2 -> DESCENT -> LANDED`) with booster separation and parachute drag.
+  - *eDofE Log:* Built a multi-stage flight state machine handling booster separation and parachute recovery dynamics.
+- [ ] **Week 43 – Physics Milestone (CSV Telemetry & Unit Tests):** Run headless test launches that output altitude, velocity, and acceleration to CSV files, verifying physics behavior before adding visuals.
+  - *eDofE Log:* Validated headless rocket physics accuracy by logging simulated flight profiles to CSV and running boundary tests.
+- [ ] **Week 44 – 3D Launchpad, Rocket & Camera Modes:** Render the ground plane, launch tower, multi-stage rocket meshes, and switchable `Camera3D` views (launchpad view, chase camera, orbital camera).
+  - *eDofE Log:* Constructed a 3D launch environment with multi-stage rocket geometry and switchable tracking cameras in Raylib.
+- [ ] **Week 45 – Exhaust Plumes & Ring-Buffer Flight Trail:** Connect your Q2 object-pooled particle system for engine exhaust and your ring buffer to draw a 3D trajectory arc behind the rocket.
+  - *eDofE Log:* Integrated pooled 3D exhaust particle effects and a circular-buffer trajectory trail into the launch visualizer.
+- [ ] **Week 46 – Mission Control HUD & Flight Replay:** Render live altitude, vertical speed, fuel gauges, stage status, and mission clock on screen, plus a playback mode for saved telemetry logs.
+  - *eDofE Log:* Developed a real-time flight telemetry HUD and historical log playback mode for the 3D simulator.
+- [ ] **Week 47 – Graphics Milestone (Keyboard-Controlled 3D Launch):** Verify a complete end-to-end 3D launch, staging event, and parachute touchdown on Windows using keyboard triggers.
+  - *eDofE Log:* Completed end-to-end integration of the 3D physics and Raylib graphics engine with full keyboard flight controls.
+- [ ] **Week 48 – Physical Mission Control Breadboard:** Wire physical `ARM` switch, `LAUNCH`, `STAGE`, and `ABORT` buttons, plus state LEDs and a countdown buzzer to your Raspberry Pi 5.
+  - *eDofE Log:* Assembled a breadboard mission-control console with tactile switches, status LEDs, and a buzzer on the Pi 5.
+- [ ] **Week 49 – Pi 5 Controller to Raylib Socket Link:** Connect your Q3 `libgpiod` socket daemon to a non-blocking receiver thread in your Windows Raylib app so physical button presses trigger live 3D launch events.
+  - *eDofE Log:* Linked the Raspberry Pi 5 hardware console to the Windows 3D simulator via non-blocking network sockets.
+- [ ] **Week 50 – Safety Abort System & Code Hardening:** Add an automated range-safety abort check (triggering an abort LED/buzzer if tilt angle exceeds safe limits) and audit memory with `valgrind`/AddressSanitizer.
+  - *eDofE Log:* Implemented automated range-safety abort triggers and verified zero memory leaks across both codebases.
+- [ ] **Week 51 – Video Demonstration & Documentation:** Write a clean `README.md` with wiring/architecture notes and record a split-screen demo video showing your Pi 5 physical console controlling the 3D launch.
+  - *eDofE Log:* Documented system architecture and recorded a hardware-in-the-loop video demonstration of the complete simulator.
+- [ ] **Week 52 – Final eDofE Submission & Sign-Off:** Compile your weekly progress logs, Git repository link, Q2 visualizer clip, and Q4 rocket demo for your DofE assessor.
+  - *eDofE Log:* Compiled all 52 weekly logs, source repositories, and demonstration videos for final DofE assessor sign-off.
 
 ## 📚 Core Reference Resources
 * **[Beej's Guide to C Programming](https://beej.us)** – Concise, modern C reference manual.
