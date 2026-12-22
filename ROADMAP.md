@@ -29,7 +29,7 @@ A structured, 52-week curriculum designed for the **Gold Duke of Edinburgh (DofE
 
 - [x] **Week 1 – Compilation Pipeline & Types:** Explore preprocessing, compiling, assembling, and linking with `gcc -Wall -Wextra -save-temps`; compare C primitive sizes (`sizeof`) to Java.
   - *eDofE Log:* Explored the 4-stage GCC compilation pipeline and analyzed primitive data type memory footprints.
-- [ ] **Week 2 – Pointers & Memory Addresses:** Learn `&` and `*` operators, inspect stack memory addresses, and implement a `swap()` function using pass-by-reference.
+- [x] **Week 2 – Pointers & Memory Addresses:** Learn `&` and `*` operators, inspect stack memory addresses, and implement a `swap()` function using pass-by-reference.
   - *eDofE Log:* Implemented pointer-based pass-by-reference functions and inspected stack memory addresses.
 - [ ] **Week 3 – Arrays & Pointer Arithmetic:** Understand how arrays decay into pointers and traverse arrays using pointer arithmetic instead of `[]` indexing.
   - *eDofE Log:* Built array traversal algorithms using pointer arithmetic to understand contiguous memory layout.
